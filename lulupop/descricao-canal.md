@@ -47,3 +47,39 @@ Toda semana a Lulu solta um desafio de dança K-pop NOVO em menos de 15 segundos
 ## Instagram (máx. 150 caracteres)
 - 🇺🇸 `💖 Lulu, your K-pop dance bestie ⭐ New challenge every week 💃 Duet & tag #lulupop 🤖 AI character`
 - 🇧🇷 `💖 Lulu, sua parceira de dança K-pop ⭐ Desafio novo toda semana 💃 Grava e marca #lulupop 🤖 Personagem IA`
+
+# Descrições dos vídeos (YouTube Shorts)
+
+## Vídeo 2 — K-pop futurista (postar primeiro)
+🇺🇸 Title: Lulu's K-pop Challenge 💙⚡ Can You Keep Up? #shorts
+Lulu's first K-pop challenge is here! 💙⚡ Arm hits on the beat, body wave, spin… and FREEZE! 🥶
+Can you keep up? Film yourself and tag #lulupop 💃
+👇 Comment the color Lulu should wear next: 💗 pink, 💚 green or 💛 gold?
+🔔 Subscribe to join the LULU CREW — new challenge every week!
+🤖 Lulu is an animated character created with AI. Original music.
+#kpop #kpopdance #dancechallenge #lulupop #shorts
+
+🇧🇷 Título: Desafio K-pop da Lulu 💙⚡ Consegue Acompanhar? #shorts
+Chegou o primeiro desafio K-pop da Lulu! 💙⚡ Batida no braço, onda, giro… e CONGELA! 🥶
+Consegue acompanhar? Grava o teu e marca #lulupop 💃
+👇 Comenta a cor da próxima roupa da Lulu: 💗 rosa, 💚 verde ou 💛 dourado?
+🔔 Se inscreve e entra pra LULU CREW — desafio novo toda semana!
+🤖 A Lulu é uma personagem animada criada com IA. Música original.
+#kpop #dancinha #desafiodedanca #lulupop #shorts
+
+## Vídeo 1 — passinho fácil (postar depois)
+🇺🇸 Title: Easiest K-pop Step Ever 💖 Try It! #shorts
+The easiest K-pop step you'll learn today 💖 Just 8 seconds — on repeat until you get it! 🔁
+Tag your bestie and do it together 👯 #lulupop
+👇 Too easy? Comment 🔥 and Lulu brings a harder one next week!
+🔔 Subscribe to join the LULU CREW!
+🤖 Lulu is an animated character created with AI. Original music.
+#kpop #easydance #kpopdance #lulupop #shorts
+
+🇧🇷 Título: O Passo de K-pop Mais Fácil 💖 Tenta Aí! #shorts
+O passo de K-pop mais fácil que você vai aprender hoje 💖 Só 8 segundos — repete até acertar! 🔁
+Marca tua melhor amiga e faz junto 👯 #lulupop
+👇 Achou fácil demais? Comenta 🔥 que a Lulu traz um mais difícil semana que vem!
+🔔 Se inscreve e entra pra LULU CREW!
+🤖 A Lulu é uma personagem animada criada com IA. Música original.
+#kpop #passinho #dancinha #lulupop #shorts
