@@ -26,6 +26,13 @@ Ler este arquivo antes de criar qualquer vídeo do canal.
 
 - Roupas sempre adequadas para todas as idades (a Lulu tem aparência jovem).
 
+## Público: crianças de 7 a 12 anos
+- YouTube: SEMPRE marcar "Sim, é conteúdo para crianças" (COPPA). Comentários ficam desligados; anúncios não personalizados.
+- TikTok e Instagram exigem 13+: não direcionar o canal a crianças lá.
+- Estilo infantil e lúdico: cores vivas, palcos alegres. Evitar visual "sexy/dark"
+  (tiras na coxa, couro preto, body wave). Saia/short ok se lúdico, com legging ou short por baixo.
+- Coreografias de brincadeira (pular, bater palma, girar, poses engraçadas).
+
 ## Referência
 - Imagem do rosto: `lulupop/lulu-rosto-referencia.png` (frame em 1s do vídeo 1).
   O link assinado do vidIQ expira; se expirar, reenviar este PNG com `vidiq_upload_image`
