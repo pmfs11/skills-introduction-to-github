@@ -24,14 +24,15 @@ Ler este arquivo antes de criar qualquer vídeo do canal.
 - Mesmo vídeo para 🇺🇸 e 🇧🇷; só título/descrição/hashtags mudam.
 - Sempre marcar rótulo de conteúdo gerado por IA ao postar.
 
-- Roupas sempre adequadas para todas as idades (a Lulu tem aparência jovem).
-
-## Público: crianças de 7 a 12 anos
-- YouTube: SEMPRE marcar "Sim, é conteúdo para crianças" (COPPA). Comentários ficam desligados; anúncios não personalizados.
-- TikTok e Instagram exigem 13+: não direcionar o canal a crianças lá.
-- Estilo infantil e lúdico: cores vivas, palcos alegres. Evitar visual "sexy/dark"
-  (tiras na coxa, couro preto, body wave). Saia/short ok se lúdico, com legging ou short por baixo.
-- Coreografias de brincadeira (pular, bater palma, girar, poses engraçadas).
+## Público: adolescentes de 13 a 15 anos (fãs de K-pop)
+- Conteúdo: **desafios de dança K-pop**. Nada infantil (brinquedos, escolinha, voz fina, "brincadeiras").
+- Plataformas: TikTok, YouTube Shorts, Instagram Reels.
+- YouTube: marcar "Não, não é conteúdo para crianças" (coerente com o conteúdo).
+- **Lulu adolescente (14–15 anos):** mesmo rosto da referência, mas corpo, altura e proporções
+  de adolescente, estilo de idol; cenários de palco, rua, estúdio/escola de dança.
+- Roupas de idol estilosas, **sem sensualizar** (sem tiras na coxa, decote, foco no corpo).
+  Saia/short ok com legging/meia-calça ou cargo/jaqueta oversized.
+- Coreografias marcadas e copiáveis (hits no beat, giros, poses), sem movimentos sensuais.
 
 ## Referência
 - Imagem do rosto: `lulupop/lulu-rosto-referencia.png` (frame em 1s do vídeo 1).
