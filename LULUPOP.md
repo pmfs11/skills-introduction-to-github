@@ -44,3 +44,7 @@ Ler este arquivo antes de criar qualquer vídeo do canal.
 |---|------|-----------|
 | 1 | Passinho fácil, palco pastel, cabelo rosa/roxo | job_35eee5de-82f1-43ca-9fb0-e51da1a97bff |
 | 2 | K-pop futurista, rabo de cavalo prata-azul, preto/azul elétrico | job_50468580-1599-486d-aa16-e2d5d5395dbe |
+
+## Contas
+- 🇧🇷 @lulupopofc (antes @passinhoslulu). @lulupop já era de outra pessoa.
+- 🇺🇸 sugestão: @lulupopofficial (alternativas: @lulupop_official, @lulupop.us)
